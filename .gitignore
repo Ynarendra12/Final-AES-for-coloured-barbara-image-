@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+
+# Keep biometric data and derived encryption keys out of version control.
+Palm.png
+keys.npy
